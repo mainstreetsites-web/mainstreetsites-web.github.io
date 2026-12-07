@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mesa Ridge Home Repair</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a small-town trade business site, confident and friendly
+   IDEA the yellow job ticket / tool tag a handyman leaves on the counter
+   PICTURE illustrated house front with ladder, toolbox and Texas sky
+   COLOUR tool yellow ground, charcoal ink, sky blue support, white panels
+   TYPE Archivo 900 display + Archivo text
+   LAYOUT laptop: title band over full-width scene; phone: title, scene, call button */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141518);--ink:light-dark(#1d1f22,#f3f1ea);--y:#ffc61a;--yd:#e0a800;--ch:#1d1f22;--sky:light-dark(#3f86c8,#2a5f93);--mut:light-dark(#5b5f66,#b4b7bd);--pan:light-dark(#f6f6f4,#1e2024);--line:light-dark(#e3e3df,#2f3238)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:900;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}
+a{color:inherit}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:var(--ch);color:#fff}
+.nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;padding:12px max(5vw,16px)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:18px;text-decoration:none}
+.logo b{display:grid;place-items:center;width:34px;height:34px;background:var(--y);color:var(--ch);border-radius:6px;font-size:15px}
+.links{display:flex;flex-wrap:wrap;gap:4px 18px;margin-left:auto;font-weight:600;font-size:15px}
+.links a{text-decoration:none;opacity:.85;padding:8px 0}
+.links a:hover{opacity:1;text-decoration:underline}
+.callb{background:var(--y);color:var(--ch);font-weight:800;text-decoration:none;padding:10px 16px;border-radius:8px;white-space:nowrap}
+@media(max-width:600px){.links{display:none}.callb{margin-left:auto}}
+</style>
+<nav class="nav"><div class="wrap">
+  <a class="logo" href="#top"><b>MR</b>Mesa Ridge Home Repair</a>
+  <div class="links"><a href="#services">Services</a><a href="#how">How it works</a><a href="#prices">Prices</a><a href="#area">Service area</a><a href="#quote">Free quote</a></div>
+  <a class="callb" href="tel:+18065550142">Call (806) 555-0142</a>
+</div></nav>
+
+<style>
+.hero{background:var(--y);color:var(--ch)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end}
+.hero h1{font-size:clamp(36px,5.4vw,60px)}
+.hero p{font-size:18px;max-width:34em;margin:14px 0 0}
+.facts{display:grid;gap:10px;min-width:220px}
+.fact{background:var(--ch);color:#fff;border-radius:10px;padding:12px 16px}
+.fact strong{display:block;font-size:24px;font-weight:900;color:var(--y);white-space:nowrap}
+.fact span{font-size:14px;opacity:.85}
+.scene{position:relative;height:clamp(230px,32vw,380px);background:linear-gradient(#8cc8f2,#d7ecfa);overflow:hidden}
+.scene svg{position:absolute;inset:0;width:100%;height:100%}
+.sample{font-size:13px;color:var(--mut);padding:8px max(5vw,16px);background:var(--pan);margin:0}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(auto-fit,minmax(9em,1fr))}}
+</style>
+<header class="hero band" id="top"><div class="wrap">
+  <div>
+    <h1>Fixes done right the first time, all over Lubbock.</h1>
+    <p>Drywall patches, fences, doors, decks and the honey-do list you keep putting off. One call, a clear price, and a clean job site when we leave.</p>
+  </div>
+  <div class="facts">
+    <div class="fact"><strong>Same week</strong><span>Most jobs scheduled within 5 days</span></div>
+    <div class="fact"><strong>Flat quotes</strong><span>You approve the price before work starts</span></div>
+  </div>
+</div></header>
+<div class="scene" aria-label="Illustration of a house with a ladder and toolbox">
+<svg viewBox="0 0 1200 380" preserveAspectRatio="xMidYMax slice">
+  <defs>
+    <linearGradient id="wall" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#f1e6d0"/><stop offset="1" stop-color="#e2d2b3"/></linearGradient>
+    <linearGradient id="roof" x1="0" x2="1"><stop offset="0" stop-color="#5a3a2c"/><stop offset="1" stop-color="#3e271d"/></linearGradient>
+    <g id="cloud"><ellipse cx="0" cy="0" rx="46" ry="16" fill="#fff" opacity=".9"/><ellipse cx="-22" cy="-10" rx="24" ry="16" fill="#fff" opacity=".9"/><ellipse cx="18" cy="-12" rx="28" ry="18" fill="#fff" opacity=".9"/></g>
+    <g id="bush"><ellipse cx="0" cy="0" rx="34" ry="22" fill="#4f8a3c"/><ellipse cx="-10" cy="-8" rx="16" ry="10" fill="#6aa553"/></g>
+  </defs>
+  <circle cx="1040" cy="70" r="40" fill="#ffd95a"/>
+  <use href="#cloud" x="200" y="70"/><use href="#cloud" x="760" y="50"/><use href="#cloud" x="470" y="110" transform="scale(1)"/>
+  <path d="M0 300 Q300 260 600 290 T1200 280 V380 H0Z" fill="#b9cf8f"/>
+  <path d="M0 330 Q400 300 800 325 T1200 320 V380 H0Z" fill="#8fb36a"/>
+  <rect x="0" y="352" width="1200" height="28" fill="#c9b48e"/>
+  <g transform="translate(420 0)">
+    <rect x="0" y="170" width="360" height="170" fill="url(#wall)"/>
+    <rect x="0" y="170" width="360" height="12" fill="#cdbb98"/>
+    <path d="M-30 178 L180 70 L390 178Z" fill="url(#roof)"/>
+    <path d="M180 70 L390 178 L370 178 L180 84Z" fill="#7a5241"/>
+    <rect x="150" y="230" width="62" height="110" fill="#2e5d8a"/><rect x="150" y="230" width="62" height="110" fill="none" stroke="#1d3d5c" stroke-width="4"/>
+    <circle cx="200" cy="288" r="4" fill="#ffc61a"/>
+    <rect x="36" y="218" width="78" height="62" fill="#9fd0f0" stroke="#fff" stroke-width="6"/><line x1="75" y1="218" x2="75" y2="280" stroke="#fff" stroke-width="4"/>
+    <rect x="248" y="218" width="78" height="62" fill="#9fd0f0" stroke="#fff" stroke-width="6"/><line x1="287" y1="218" x2="287" y2="280" stroke="#fff" stroke-width="4"/>
+    <rect x="140" y="336" width="82" height="8" fill="#a88f68"/>
+  </g>
+  <g transform="translate(830 130) rotate(12)">
+    <rect x="0" y="0" width="8" height="230" fill="#9aa1a8"/><rect x="52" y="0" width="8" height="230" fill="#7c838a"/>
+    <g fill="#b8bec4"><rect x="4" y="22" width="52" height="6"/><rect x="4" y="62" width="52" height="6"/><rect x="4" y="102" width="52" height="6"/><rect x="4" y="142" width="52" height="6"/><rect x="4" y="182" width="52" height="6"/></g>
+  </g>
+  <g transform="translate(300 318)">
+    <rect x="0" y="0" width="96" height="40" rx="4" fill="#d1352b"/><rect x="0" y="0" width="96" height="10" fill="#a8261f"/>
+    <path d="M30 0 v-14 h36 v14" fill="none" stroke="#1d1f22" stroke-width="6"/>
+    <rect x="0" y="40" width="96" height="6" fill="#000" opacity=".15"/>
+  </g>
+  <use href="#bush" x="430" y="340"/><use href="#bush" x="760" y="342"/><use href="#bush" x="1080" y="318"/><use href="#bush" x="120" y="322"/>
+</svg>
+</div>
+<p class="sample">Sample website made to show the design. Business name, phone and prices are examples.</p>
+
+<style>
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:16px;margin-top:24px}
+.card{background:var(--pan);border:1px solid var(--line);border-radius:12px;padding:20px}
+.card h3{font-size:20px;margin-bottom:6px}
+.card p{margin:0;color:var(--mut)}
+.tag{display:inline-block;background:var(--y);color:var(--ch);font-weight:800;font-size:13px;padding:2px 10px;border-radius:99px;margin-bottom:12px}
+h2{font-size:clamp(28px,3.4vw,40px)}
+.lead{color:var(--mut);max-width:40em;margin:10px 0 0}
+</style>
+<section class="band" id="services"><div class="wrap">
+  <h2>What we fix</h2>
+  <p class="lead">Small jobs and medium projects for homes and rentals. If it is on your list, ask us.</p>
+  <div class="svc" id="svcList"></div>
+</div></section>
+
+<style>
+.how{background:var(--ch);color:#fff}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(14em,1fr));gap:20px;margin-top:24px;counter-reset:s}
+.step{border-top:4px solid var(--y);padding-top:14px}
+.step h3{font-size:22px;margin-bottom:6px}
+.step p{margin:0;opacity:.85}
+.how h2{color:#fff}
+</style>
+<section class="band how" id="how"><div class="wrap">
+  <h2>How it works</h2>
+  <div class="steps">
+    <div class="step"><h3>Tell us the job</h3><p>Call, text or send the form with a photo. We reply the same business day.</p></div>
+    <div class="step"><h3>Get a flat price</h3><p>We quote the whole job up front. No surprise fees after the work.</p></div>
+    <div class="step"><h3>We fix it</h3><p>On time, tidy, and we haul away the mess. You pay when you are happy.</p></div>
+  </div>
+</div></section>
+
+<style>
+.prices{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:start;margin-top:24px}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line)}
+td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.calc{background:var(--y);color:var(--ch);border-radius:14px;padding:20px}
+.calc label{display:block;font-weight:700;margin:12px 0 6px}
+.calc select,.calc input{width:100%;font:16px Archivo,sans-serif;padding:10px;border:2px solid var(--ch);border-radius:8px;background:#fff;color:#1d1f22;min-height:44px}
+.total{font-size:clamp(34px,5vw,48px);font-weight:900;margin-top:14px;white-space:nowrap}
+.calc small{display:block;font-size:13px}
+@media(max-width:760px){.prices{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="prices"><div class="wrap">
+  <h2>Starting prices</h2>
+  <p class="lead">Typical jobs in our area. Your exact price comes with the free quote.</p>
+  <div class="prices">
+    <div class="scroll"><table><thead><tr><th>Job</th><th class="n">From</th></tr></thead><tbody id="ptab"></tbody></table></div>
+    <div class="calc" aria-live="polite">
+      <h3 style="font-size:22px">Quick estimate</h3>
+      <label for="job">Job</label><select id="job"></select>
+      <label for="qty">How many</label><input id="qty" type="number" min="1" max="20" value="2" inputmode="numeric">
+      <div class="total" id="tot">$0</div>
+      <small>Estimate only. Trip fee included. Materials quoted separately.</small>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.area{background:var(--pan)}
+.area .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center}
+.towns{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.towns span{background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-weight:600}
+.hours{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:18px}
+.hours div{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px solid var(--line)}
+.hours div:last-child{border:0}
+@media(max-width:760px){.area .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band area" id="area"><div class="wrap">
+  <div>
+    <h2>Lubbock and nearby</h2>
+    <p class="lead">We drive to you within about 25 miles of downtown Lubbock.</p>
+    <div class="towns"><span>Lubbock</span><span>Wolfforth</span><span>Shallowater</span><span>Slaton</span><span>Idalou</span><span>Ransom Canyon</span></div>
+  </div>
+  <div class="hours" aria-label="Opening hours">
+    <div><span>Monday to Friday</span><strong>7:30 am – 6 pm</strong></div>
+    <div><span>Saturday</span><strong>8 am – 2 pm</strong></div>
+    <div><span>Sunday</span><strong>Closed</strong></div>
+  </div>
+</div></section>
+
+<style>
+.quote .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px}
+form{display:grid;gap:12px}
+form label{font-weight:700;font-size:15px}
+form input,form textarea,form select{width:100%;font:16px Archivo,sans-serif;padding:10px 12px;border:2px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);min-height:44px}
+form input:focus,form textarea:focus,form select:focus,.calc select:focus,.calc input:focus{outline:3px solid var(--sky);outline-offset:1px}
+form button{background:var(--ch);color:#fff;font:800 17px Archivo,sans-serif;border:0;border-radius:10px;padding:14px;cursor:pointer;min-height:48px}
+:root[data-theme=dark] form button{background:var(--y);color:var(--ch)}
+.ok{display:none;background:var(--y);color:var(--ch);border-radius:10px;padding:14px;font-weight:700}
+@media(max-width:760px){.quote .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band quote" id="quote"><div class="wrap">
+  <div>
+    <h2>Get a free quote</h2>
+    <p class="lead">Send the job and a photo if you have one. We answer the same business day.</p>
+    <p style="font-size:22px;font-weight:800;margin-top:18px">(806) 555-0142</p>
+    <p style="margin:0;color:var(--mut)">hello@mesaridgerepair.com</p>
+  </div>
+  <form id="qf" novalidate>
+    <div><label for="nm">Your name</label><input id="nm" autocomplete="name" required></div>
+    <div><label for="ph">Phone</label><input id="ph" type="tel" autocomplete="tel" required></div>
+    <div><label for="jb">Job type</label><select id="jb"></select></div>
+    <div><label for="ds">Tell us about it</label><textarea id="ds" rows="4"></textarea></div>
+    <button type="submit">Send my request</button>
+    <div class="ok" id="ok" role="status">Thanks! This is a sample site, so nothing was sent.</div>
+  </form>
+</div></section>
+
+<style>
+.foot{background:var(--ch);color:#fff;font-size:15px}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
+.foot a{opacity:.85}
+</style>
+<footer class="band foot"><div class="wrap">
+  <div><strong>Mesa Ridge Home Repair</strong><br>Lubbock, Texas · (806) 555-0142</div>
+  <div>Free quotes · Clean job sites</div>
+  <div><a href="#top">Back to top</a></div>
+</div></footer>
+
+<script>
+{
+const S=[
+ {n:"Drywall repair",t:"Walls",d:"Holes, cracks and water spots patched, textured and painted to match.",p:95,u:"per patch"},
+ {n:"Fence repair",t:"Outdoor",d:"Loose pickets, leaning posts and broken gates fixed or replaced.",p:120,u:"per section"},
+ {n:"Door fixes",t:"Inside",d:"Sticking doors, new handles, locks and storm doors installed.",p:85,u:"per door"},
+ {n:"Deck and porch",t:"Outdoor",d:"Board replacement, railings, sanding and sealing.",p:180,u:"per repair"},
+ {n:"TV and shelf mounting",t:"Inside",d:"Mounted level and secure, cables hidden where possible.",p:75,u:"per item"},
+ {n:"Ceiling fans and fixtures",t:"Inside",d:"Swap old fixtures for new fans and lights.",p:110,u:"per fixture"}
+];
+const TRIP=45;
+const $=id=>document.getElementById(id);
+const money=v=>"$"+v.toLocaleString("en-US");
+$("svcList").innerHTML=S.map(s=>`<div class="card"><span class="tag">${s.t}</span><h3>${s.n}</h3><p>${s.d}</p></div>`).join("");
+$("ptab").innerHTML=S.map(s=>`<tr><td>${s.n} <span style="color:var(--mut);font-size:14px">${s.u}</span></td><td class="n">${money(s.p)}</td></tr>`).join("")+`<tr><td>Trip fee</td><td class="n">${money(TRIP)}</td></tr>`;
+const opts=S.map((s,i)=>`<option value="${i}">${s.n}</option>`).join("");
+$("job").innerHTML=opts;$("jb").innerHTML=opts+'<option value="x">Something else</option>';
+const calc=()=>{const s=S[+$("job").value];let q=Math.max(1,Math.min(20,parseInt($("qty").value,10)||1));$("tot").textContent=money(s.p*q+TRIP)};
+$("job").addEventListener("change",calc);$("qty").addEventListener("input",calc);calc();
+$("qf").addEventListener("submit",e=>{e.preventDefault();if(!$("nm").value.trim()||!$("ph").value.trim()){($("nm").value.trim()?$("ph"):$("nm")).focus();return}$("ok").style.display="block"});
+}
+</script>
+</body>
+</html>
